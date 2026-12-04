@@ -25,3 +25,7 @@ Over ten years in performance marketing and PPC. Self-taught in Python with no c
 ## Talks and training
 
 Workshops, build days and talks on practical AI for marketing teams: **[garystow.co.uk/speaking](https://garystow.co.uk/speaking/)**
+
+## Support
+
+Everything here is free. If something helped you, you can support it at **[ko-fi.com/garystow](https://ko-fi.com/garystow)**.
